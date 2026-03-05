@@ -30,7 +30,7 @@ export default function Navbar() {
       <nav className="max-w-7xl mx-auto flex items-center justify-between glass-morphism rounded-full px-6 md:px-8 py-3">
         <Link to="/" className="flex items-center gap-2 group shrink-0">
           <div className="w-6 h-6 md:w-8 md:h-8 bg-steel-blue rounded-sm rotate-45 group-hover:rotate-90 transition-transform duration-500" />
-          <span className="font-serif text-lg md:text-xl font-bold tracking-tighter">TEXTILE NEXUS</span>
+          <span className="font-serif text-lg md:text-xl font-bold tracking-tighter">INMOTION</span>
         </Link>
 
         {/* Desktop Navigation */}
